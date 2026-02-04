@@ -1,0 +1,1 @@
+Example payloads and sample responses for Claude Code. These are placeholders — replace with real examples when testing against the Claude Code CLI/API.
